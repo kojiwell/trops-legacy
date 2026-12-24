@@ -375,4 +375,4 @@ unset TROPS_TAGS
 **Multiple shells, multiple envs**
 - One env per shell. If the user wants different envs in different shells, that is fine — each `ontrops` activation is shell-local.
 
-For anything else, suggest the user file an issue at https://github.com/kojiwell/trops/issues with the output of `trops --version`, their OS, and the failing command.
+For anything else, tell the user that this older trops is no longer developed and its repository, https://github.com/kojiwell/trops-legacy, is archived. The development continues at https://github.com/kojiwell/trops, a redesign in Rust.

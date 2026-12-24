@@ -10,6 +10,12 @@ Trops
    :target: LICENSE
    :alt: Repository License
 
+.. important::
+
+   **Development has moved to** `kojiwell/trops <https://github.com/kojiwell/trops>`_, a from-scratch redesign of trops in Rust. This repository, ``trops-legacy``, holds the older trops, written in Python. It is archived: it stays here to read, but it gets no more changes.
+
+   The package ``trops`` on PyPI is this older version. To install the new one, see its `README <https://github.com/kojiwell/trops#install>`_. If you already use the older one, read `Moving from the older trops <https://github.com/kojiwell/trops#moving-from-the-older-trops>`_ first.
+
 Trops is a command-line tool designed for tracking system operations on destributed Linux systems. It keeps a log of executed commands and modified files, being helpful for developing Ansible roles, Dockerfiles, and similar tasks. It is portable and easy to use, and it can be used in a variety of environments, such as local, remote, and containerized environments. You can store your log on a private, internal Git repository (not public) and link it to issues in tools such as GitLab and Redmine.
 
 It aims for solving these challenges:
@@ -65,7 +71,7 @@ If you use `Claude Code <https://claude.com/claude-code>`_, you can install a sk
 
     mkdir -p ~/.claude/skills/trops && \
       wget -O ~/.claude/skills/trops/SKILL.md \
-        https://raw.githubusercontent.com/kojiwell/trops/main/SKILL.md
+        https://raw.githubusercontent.com/kojiwell/trops-legacy/main/SKILL.md
 
 After installing, ask Claude something like "install trops" or "set up a trops env for this project" and the skill will load automatically. Re-run the command above any time to pull the latest version of the skill.
 
@@ -249,10 +255,4 @@ The tropsrc looks like this::
 Contributing
 ============
 
-If you have a problem, please `create an issue <https://github.com/kojiwell/trops/issues/new>`_ or a pull request.
-
-1. Fork it ( https://github.com/kojiwell/trops/fork )
-2. Create your feature branch (``git checkout -b my-new-feature``)
-3. Commit your changes (``git commit -am 'Add some feature'``)
-4. Push to the branch (``git push origin my-new-feature``)
-5. Create a new Pull Request
+This repository is archived and does not take issues or pull requests. Please go to `kojiwell/trops <https://github.com/kojiwell/trops>`_, where the development continues.

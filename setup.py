@@ -15,7 +15,7 @@ setuptools.setup(
     long_description_content_type="text/x-rst",
     license="MIT",
     keywords="linux system administration",
-    url="http://github.com/kojiwell/trops",
+    url="https://github.com/kojiwell/trops-legacy",
     package_dir={"": "src"},
     packages=setuptools.find_packages(where="src"),
     long_description=read('README.rst'),
